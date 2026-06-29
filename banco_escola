@@ -1,0 +1,26 @@
+# Projeto SQL - Sistema Escolar
+
+Este projeto simula um sistema de gestão escolar utilizando SQL Server.
+
+O objetivo é praticar modelagem de dados, criação de tabelas, relacionamentos e consultas SQL.
+
+## ⚙️ Tecnologias
+- SQL Server
+- T-SQL
+- Modelagem relacional
+- GitHub
+
+## Estrutura do projeto
+O projeto foi desenvolvido de forma evolutiva e o script principal contém:
+- Criação e modelagem de tabelas
+- Ajustes estruturais no banco de dados
+- Manipulação e consultas de dados
+- Testes e validação do sistema
+
+## Observação
+O código SQL está concentrado em um único arquivo, refletindo o processo de desenvolvimento durante o aprendizado.
+
+Em versões futuras, o projeto será reorganizado em arquivos separados para melhor manutenção.
+
+## Objetivo
+Praticar SQL e construir um projeto de portfólio funcional.
